@@ -1,5 +1,7 @@
 Welcome to the yeru130.github.io wiki!
 
+正则引用
+
 var str="<title>项目目录</title>";
 var reg=/^(?:\<title\>)(.*)(?:\<\/title\>)$/;
 reg.exec(str);
